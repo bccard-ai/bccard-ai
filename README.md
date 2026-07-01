@@ -14,7 +14,7 @@ Korea's only financial company building AI in the open. We don't just consume AI
 
 ## Capabilities
 
-- **Scale & reliability** — **10B+** annual transactions, **99.999%** for **seve years**, **5/5** government data licenses (industry first).
+- **Scale & reliability** — **10B+** annual transactions, **99.999%** availability for **several decades**, **5/5** government data licenses (industry first).
 - **Agentic AI** — End-to-end platform with SLM Swarm via MOAI, from orchestration to production deployment.
 - **Inference optimization** — Multi-SLM cluster architecture with **3× speedup** and **70% GPU reduction**.
 - **Foundation models** — Finance-specialized LLM training, embeddings, and domain adaptation.
