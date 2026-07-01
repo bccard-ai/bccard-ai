@@ -1,6 +1,6 @@
 # BC AI
 
-**국가대표 금융 AI 리딩 컴퍼니** · The AI-native organization at [BC Card](https://www.bccard.com)
+**금융 AI Native 컴퍼니** · The AI-native organization at [BC Card](https://www.bccard.com)
 
 *Building the future of finance — in the open.*
 
